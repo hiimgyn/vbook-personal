@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Omega Scans",
+    "author": "hiimgyn",
+    "version": 1,
+    "source": "https://omegascans.org",
+    "regexp": "(www.)?omegascans.org/series/[^/]+$",
+    "description": "Đọc truyện tranh trên trang Omega Scans",
+    "locale": "en_US",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

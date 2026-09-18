@@ -7,7 +7,7 @@ function addItem(arr, title, input) {
 function execute() {
     var tabs = [];
 
-    addItem(tabs, "Danh sách: Phim đang chiếu", BASE_URL + "/api/films/danh-sach/phim-dang-chieu?page=1");
+    addItem(tabs, "Danh sách: Phim đang chiếu", BASE_URL + "/api/films/danh-sach/dang-chieu?page=1");
     addItem(tabs, "Danh sách: Phim bộ", BASE_URL + "/api/films/danh-sach/phim-bo?page=1");
     addItem(tabs, "Danh sách: Phim lẻ", BASE_URL + "/api/films/danh-sach/phim-le?page=1");
     addItem(tabs, "Danh sách: TV Shows", BASE_URL + "/api/films/danh-sach/tv-shows?page=1");
@@ -16,7 +16,7 @@ function execute() {
     addItem(tabs, "Thể loại: Tình Cảm", BASE_URL + "/api/films/the-loai/tinh-cam?page=1");
     addItem(tabs, "Thể loại: Hoạt Hình", BASE_URL + "/api/films/the-loai/hoat-hinh?page=1");
     addItem(tabs, "Thể loại: Kinh Dị", BASE_URL + "/api/films/the-loai/kinh-di?page=1");
-    addItem(tabs, "Thể loại: Viễn Tưởng", BASE_URL + "/api/films/the-loai/vien-tuong?page=1");
+    addItem(tabs, "Thể loại: Khoa Học Viễn Tưởng", BASE_URL + "/api/films/the-loai/khoa-hoc-vien-tuong?page=1");
 
     addItem(tabs, "Quốc gia: Âu Mỹ", BASE_URL + "/api/films/quoc-gia/au-my?page=1");
     addItem(tabs, "Quốc gia: Hàn Quốc", BASE_URL + "/api/films/quoc-gia/han-quoc?page=1");

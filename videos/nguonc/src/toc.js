@@ -39,13 +39,8 @@ function execute(url) {
             var data = m3u8 || embed;
             if (!data) return;
 
-            var encoded = encodeURIComponent(JSON.stringify({
-                m3u8: m3u8,
-                embed: embed,
-                slug: cleanText(item.slug || "")
-            }));
-
-            pushChap(chapters, serverName + " - Tập " + epName, "nguonc://track?data=" + encoded, false);
+            var title = (servers.length > 1 ? (serverName + " - ") : "") + "Tập " + epName;
+            pushChap(chapters, title, data, false);
         });
     });
 

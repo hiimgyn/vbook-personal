@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "Truyện Tuổi Thơ",
+    "author": "hiimgyn",
+    "version": 1,
+    "source": "https://truyentuoitho.com",
+    "regexp": "(www.)?truyentuoitho.com/manga/[^/]+/$",
+    "description": "Đọc truyện tranh tuổi thơ trên Truyentuoitho.com",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

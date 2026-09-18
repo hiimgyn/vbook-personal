@@ -8,7 +8,7 @@
       "name": "Truyện QQ",
       "author": "hiimgyn",
       "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/truyenqq/plugin.zip",
-      "version": 7,
+      "version": 8,
       "type": "comic",
       "locale": "vi_VN",
       "source": "https://truyenqqko.com",
@@ -30,7 +30,7 @@
       "name": "Truyện Full",
       "author": "hiimgyn",
       "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/truyenfull/plugin.zip",
-      "version": 6,
+      "version": 7,
       "type": "novel",
       "locale": "vi_VN",
       "source": "https://truyenhoan.com",
@@ -112,7 +112,7 @@
       "name": "TruyenDich.AI",
       "author": "hiimgyn",
       "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/truyendich.ai/plugin.zip",
-      "version": 2,
+      "version": 3,
       "source": "https://truyendich.fit",
       "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/truyendich.ai/icon.png",
       "description": "Đọc truyện trên TruyenDich.AI",
@@ -147,7 +147,7 @@
       "name": "HentaiVietsubVideo",
       "author": "hiimgyn",
       "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/videos/hentaivietsub/plugin.zip",
-      "version": 1,
+      "version": 2,
       "source": "https://hentaivietsub.com",
       "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/videos/hentaivietsub/icon.png",
       "description": "HentaiVietsub Video",
@@ -155,16 +155,75 @@
       "locale": "en_US",
       "tag": "nsfw"
     },
-       {
+    {
       "name": "NguonC",
       "author": "hiimgyn",
       "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/videos/nguonc/plugin.zip",
-      "version": 1,
+      "version": 2,
       "source": "https://phim.nguonc.com",
       "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/videos/nguonc/icon.png",
       "description": "Video extension for NguonC API",
       "type": "video",
       "locale": "vi_VN"
+    },
+    {
+      "name": "Omega Scans",
+      "author": "hiimgyn",
+      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/omegascans/plugin.zip",
+      "version": 1,
+      "source": "https://omegascans.org",
+      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/omegascans/icon.png",
+      "description": "Đọc truyện tranh trên trang Omega Scans",
+      "type": "comic",
+      "locale": "en_US",
+      "tag": "nsfw"
+    },
+    {
+      "name": "Truyện Tuổi Thơ",
+      "author": "hiimgyn",
+      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/truyentuoitho/plugin.zip",
+      "version": 1,
+      "source": "https://truyentuoitho.com",
+      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/truyentuoitho/icon.png",
+      "description": "Đọc truyện tranh Manga, Manhwa, Manhua tại Truyện Tuổi Thơ",
+      "type": "comic",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "SayHentai (Kim)",
+      "author": "hiimgyn",
+      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/sayhentai-kim/plugin.zip",
+      "version": 1,
+      "source": "https://sayhentai.kim",
+      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/sayhentai-kim/icon.png",
+      "description": "Đọc truyện tranh hentai tiếng Việt tại SayHentai Kim",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "HentaiVn",
+      "author": "hiimgyn",
+      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/hentaivnx/plugin.zip",
+      "version": 1,
+      "source": "https://www.hentaivnx.com",
+      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/hentaivnx/icon.png",
+      "description": "Đọc truyện hentai vietsub online tại HentaiVN",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "FapManga",
+      "author": "hiimgyn",
+      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/fapmanga/plugin.zip",
+      "version": 1,
+      "source": "https://fapmanga.com",
+      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/fapmanga/icon.png",
+      "description": "Đọc truyện hentai chất lượng cao tại FapManga",
+      "type": "comic",
+      "locale": "vi_VN",
+      "tag": "nsfw"
     }
   ]
 }

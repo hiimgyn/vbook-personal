@@ -2,7 +2,7 @@
   "metadata": {
     "name": "TruyenDich.AI",
     "author": "hiimgyn",
-    "version": 2,
+    "version": 3,
     "source": "https://truyendich.fit",
     "regexp": "https://truyendich\\.fit/doc-truyen(?:/(?:ai|cv))?/.*",
     "description": "Đọc truyện trên TruyenDich.AI",

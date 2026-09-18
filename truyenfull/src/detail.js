@@ -24,9 +24,14 @@ function execute(url) {
             input: author.attr('href'),
             script: "gen.js"
         });
+        var name = doc.select("h1.title, h3.title, h1").first();
+        var titleText = name ? name.text().trim() : "";
+        var coverImg = doc.select("div.book img, .book img, .books img").first();
+        var cover = coverImg ? (coverImg.attr("src") || coverImg.attr("data-image") || "") : "";
+
         return Response.success({
-            name: doc.select("h3.title").text(),
-            cover: doc.select("div.book img").attr("src"),
+            name: titleText,
+            cover: cover,
             author: doc.select("div.info div a").first().text(),
             description: doc.select("div.desc-text").html(),
             detail: "",

@@ -9,7 +9,7 @@ function execute() {
         },
         {
             title: "Phim đang chiếu",
-            input: BASE_URL + "/api/films/danh-sach/phim-dang-chieu?page={{page}}",
+            input: BASE_URL + "/api/films/danh-sach/dang-chieu?page={{page}}",
             script: "gen.js"
         },
         {

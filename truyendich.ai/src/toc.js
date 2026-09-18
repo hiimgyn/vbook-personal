@@ -1,47 +1,48 @@
 load("config.js");
 
-function buildChapterName(element) {
-  var spans = element.select("span");
-  if (!spans || spans.size() === 0) return cleanText(element.text());
-
-  var chapterLabel = cleanText(spans.first().text());
-  if (!chapterLabel) return cleanText(element.text());
-
-  var subtitle = cleanText(spans.last().text());
-  if (!subtitle || subtitle === chapterLabel) return chapterLabel;
-  if (subtitle.indexOf(chapterLabel) === 0) return subtitle;
-
-  return chapterLabel + " " + subtitle;
-}
-
 function execute(url) {
-  var route = parseRoute(url);
-  if (!route) return null;
+  var apiUrl = url;
+  var slug = "";
+  var edition = "base";
 
-  var tocUrl = buildRoute({
-    edition: route.edition,
-    slug: route.slug,
-    kind: route.kind === "page" ? "page" : "detail",
-    pageNo: route.pageNo || 1,
-  });
-  var response = fetch(buildAbsoluteUrl(tocUrl));
+  if (url.indexOf("/api/novels/") >= 0) {
+    apiUrl = url;
+    var matchSlug = url.match(/\/api\/novels\/([^/?#]+)\/chapters/);
+    slug = matchSlug ? matchSlug[1] : "";
+    var matchEdition = url.match(/[?&]edition=([^&#]+)/);
+    if (matchEdition) edition = matchEdition[1];
+  } else {
+    var route = parseRoute(url);
+    if (!route) return null;
+    slug = route.slug;
+    edition = route.edition || "base";
+    apiUrl = BASE_URL + "/api/novels/" + slug + "/chapters?page=1&size=100";
+  }
+
+  var response = fetch(apiUrl);
   if (!response.ok) return null;
 
-  var doc = response.html();
-  var chapterSection = doc.select("section:has(h2:contains(Danh sách chương))").first();
-  var chapterElements = chapterSection
-    ? chapterSection.select("a[href*=/chuong-]")
-    : doc.select("a[href*=/chuong-]");
-
+  var json = response.json();
+  var items = json.items || [];
   var data = [];
-  chapterElements.forEach(function (element) {
-    var chapterRoute = parseRoute(element.attr("href"));
-    if (!chapterRoute || chapterRoute.kind !== "chapter") return;
-    chapterRoute.edition = route.edition;
+
+  items.forEach(function (item) {
+    var name = "Chương " + item.chapter_number;
+    if (item.title) {
+      name += ": " + cleanText(item.title);
+    }
+
+    var chapterSegment = "chuong-" + item.chapter_number;
+    var chapRoute = {
+      edition: edition,
+      slug: slug,
+      kind: "chapter",
+      chapterSegment: chapterSegment,
+    };
 
     data.push({
-      name: buildChapterName(element),
-      url: buildRoute(chapterRoute),
+      name: name,
+      url: buildRoute(chapRoute),
       host: BASE_URL,
     });
   });

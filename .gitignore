@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# AI Folder
+.claude
+.claude/
+
+.agents
+.agents/
+
+AGENTS.md
+GEMINI.md
+
+scripts/

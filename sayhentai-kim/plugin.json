@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "SayHentai (Kim)",
+    "author": "hiimgyn",
+    "version": 1,
+    "source": "https://sayhentai.kim",
+    "regexp": "(www.)?sayhentai.kim/(truyen|doc-truyen)/[^/]+.html$",
+    "description": "Đọc truyện tranh trên trang SayHentai.kim",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

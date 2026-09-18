@@ -8,13 +8,16 @@ function isAllowedTrack(url) {
     if (low.indexOf("mubet.win") > -1) return false;
     if (low.indexOf("9bet.download") > -1) return false;
     if (low.indexOf(".m3u8") > -1 || low.indexOf(".mp4") > -1) return true;
+    if (low.indexOf("wogplayer.top") > -1) return true;
+    if (low.indexOf("streamforester.name") > -1) return true;
+    if (low.indexOf("vcast.name") > -1) return true;
     if (low.indexOf("streamqq.com") > -1) return true;
     if (low.indexOf("trivonix.top") > -1) return true;
     if (low.indexOf("playheovl.xyz") > -1) return true;
     return false;
 }
 
-function pushTrack(tracks, seen, url) {
+function pushTrack(tracks, seen, url, title) {
     url = (url || "") + "";
     if (!url) return;
     url = url.replace(/&amp;/g, "&");
@@ -22,7 +25,48 @@ function pushTrack(tracks, seen, url) {
     if (!isAllowedTrack(url)) return;
     if (seen[url]) return;
     seen[url] = true;
-    tracks.push({ title: "Server " + String(tracks.length + 1), data: url });
+    var trackTitle = title || ("Server " + String(tracks.length + 1));
+    tracks.push({ title: trackTitle, data: url });
+}
+
+function resolvePlayerSource(src, label, tracks, seen) {
+    if (!src) return;
+    var m = src.match(/\/videos\/([a-zA-Z0-9]+)/);
+    if (m && m[1]) {
+        var videoId = m[1];
+        try {
+            var confRes = fetch("https://wogplayer.top/videos/" + videoId + "/config?d=hentaivietsub.com", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Referer": "https://wogplayer.top/"
+                },
+                body: "{}"
+            });
+            if (confRes && confRes.ok) {
+                var confJson = confRes.json();
+                if (confJson && confJson.sources && confJson.sources.length > 0) {
+                    var m3u8File = confJson.sources[0].file;
+                    if (m3u8File && !seen[m3u8File]) {
+                        seen[m3u8File] = true;
+                        tracks.push({ title: label + " (HLS)", data: m3u8File });
+                    }
+                }
+            }
+        } catch (e) {}
+    }
+
+    pushTrack(tracks, seen, src, label + " (Embed)");
+}
+
+function extractFromButtons(doc, tracks, seen) {
+    var buttons = doc.select(".set-player-source");
+    for (var i = 0; i < buttons.size(); i++) {
+        var btn = buttons.get(i);
+        var label = (btn.text() || "").trim() || ("Server " + (i + 1));
+        var src = btn.attr("data-source") || "";
+        resolvePlayerSource(src, label, tracks, seen);
+    }
 }
 
 function extractFromText(text, tracks, seen) {
@@ -76,8 +120,12 @@ function execute(url) {
     if (!res.ok) return Response.error("Cannot load: " + res.status);
     var doc = res.html();
 
-    extractFromDom(doc, tracks, seen);
-    extractFromText(res.text() + "", tracks, seen);
+    extractFromButtons(doc, tracks, seen);
+
+    if (tracks.length === 0) {
+        extractFromDom(doc, tracks, seen);
+        extractFromText(res.text() + "", tracks, seen);
+    }
 
     if (tracks.length === 0) {
         extractFromBrowser(url, tracks, seen);

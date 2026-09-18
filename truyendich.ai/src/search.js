@@ -1,8 +1,14 @@
 load("config.js");
 
-function buildDescription(card) {
-  var box = card.select("div:has(> span:contains(Chương))").last();
-  return box ? cleanText(box.text()) : "";
+function buildDescription(item) {
+  var parts = [];
+  if (item.author) parts.push(cleanText(item.author));
+  if (item.latest_chapter_number) {
+    parts.push("Chương " + item.latest_chapter_number);
+  }
+  if (item.status === "completed") parts.push("Full");
+  if (item.status === "ongoing") parts.push("Đang ra");
+  return parts.join(" | ");
 }
 
 function execute(key, page) {
@@ -12,30 +18,35 @@ function execute(key, page) {
   var pageNo = parseInt(page || "1", 10);
   if (!pageNo || pageNo < 1) pageNo = 1;
 
-  var response = fetch(
-    BASE_URL + "/tim-kiem?q=" + encodeURIComponent(key) + "&page=" + pageNo,
-  );
+  var apiUrl =
+    BASE_URL +
+    "/api/novels/search?q=" +
+    encodeURIComponent(key) +
+    "&page=" +
+    pageNo +
+    "&size=20";
+
+  var response = fetch(apiUrl);
   if (!response.ok) return null;
 
-  var doc = response.html();
-  var nextHref = doc.select("main a:contains(Trang sau)").attr("href");
-  var match = nextHref.match(/[?&]page=(\d+)/);
-  var next = match ? match[1] : "";
-
+  var json = response.json();
+  var items = json.items || [];
   var data = [];
-  doc.select("main a.group[href^=/doc-truyen/]").forEach(function (card) {
-    var name = cleanText(card.select("h3").text());
-    var link = normalizeUrl(card.attr("href"));
-    if (!name || !link) return;
 
+  items.forEach(function (item) {
+    if (!item || !item.slug || !item.title) return;
     data.push({
-      name: name,
-      link: link,
+      name: cleanText(item.title),
+      link: buildRoute({ edition: "base", slug: item.slug, kind: "detail" }),
       host: BASE_URL,
-      cover: buildAbsoluteUrl(card.select("img").attr("src")),
-      description: buildDescription(card),
+      cover: buildAbsoluteUrl(item.image_url),
+      description: buildDescription(item),
     });
   });
+
+  var total = json.total ? parseInt(json.total, 10) : 0;
+  var next = "";
+  if (total > pageNo * 20) next = String(pageNo + 1);
 
   return Response.success(data, next);
 }
