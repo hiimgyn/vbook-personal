@@ -21,7 +21,13 @@ function execute(url) {
     if (!url) return Response.error("No url");
     url = normalizeLink(url);
 
-    var res = fetch(url, { method: "GET" });
+    var res = fetch(url, {
+        method: "GET",
+        headers: {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+            "Referer": BASE_URL + "/"
+        }
+    });
     if (!res.ok) return Response.error("Cannot load: " + res.status);
 
     var doc = res.html();

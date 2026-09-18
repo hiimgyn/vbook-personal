@@ -28,7 +28,13 @@ function buildFilmApiUrl(slug) {
 }
 
 function getJson(url) {
-    var res = fetch(url, { method: "GET" });
+    var res = fetch(url, {
+        method: "GET",
+        headers: {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+            "Referer": BASE_URL + "/"
+        }
+    });
     if (!res.ok) return { ok: false, status: res.status, data: null };
     return { ok: true, status: res.status, data: res.json() };
 }

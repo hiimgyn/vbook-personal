@@ -2,7 +2,7 @@
   "metadata": {
     "name": "SayHentai (Kim)",
     "author": "hiimgyn",
-    "version": 1,
+    "version": 2,
     "source": "https://sayhentai.kim",
     "regexp": "(www.)?sayhentai.kim/(truyen|doc-truyen)/[^/]+.html$",
     "description": "Đọc truyện tranh trên trang SayHentai.kim",

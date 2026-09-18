@@ -2,7 +2,7 @@
   "metadata": {
     "name": "NguonC",
     "author": "hiimgyn",
-    "version": 2,
+    "version": 3,
     "source": "https://phim.nguonc.com",
     "regexp": "https?:\\/\\/(?:www\\.)?phim\\.nguonc\\.com\\/phim\\/[a-zA-Z0-9-]+\\/?$",
     "description": "Video extension for NguonC API",

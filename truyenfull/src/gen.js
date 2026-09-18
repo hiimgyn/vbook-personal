@@ -2,8 +2,14 @@ load('config.js');
 function execute(url, page) {
     if (!page) page = '1';
 
-    let baseUrl = url.endsWith("/") ? url.slice(0, -1) : url;
-    let response = fetch(baseUrl + "/trang-" + page);
+    let cleanUrl = url.endsWith("/") ? url : (url + "/");
+    let fetchUrl = (page && page !== '1') ? (cleanUrl + "trang-" + page + "/") : cleanUrl;
+    let response = fetch(fetchUrl, {
+        headers: {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36',
+            'Referer': BASE_URL + '/'
+        }
+    });
 
     if (!response.ok) return null;
 
@@ -17,7 +23,7 @@ function execute(url, page) {
         if (nextText) next = nextText.trim();
     }
 
-    doc.select(".list-truyen .row[itemscope]").forEach(e => {
+    doc.select(".list-truyen .row[itemscope], .list-truyen .row").forEach(e => {
         let titleEl = e.select(".truyen-title > a").first();
         let name = titleEl ? titleEl.text() : "";
         let link = titleEl ? titleEl.attr("href") : "";

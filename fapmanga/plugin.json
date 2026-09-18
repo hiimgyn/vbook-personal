@@ -2,7 +2,7 @@
   "metadata": {
     "name": "FapManga",
     "author": "hiimgyn",
-    "version": 1,
+    "version": 2,
     "source": "https://fapmanga.com",
     "regexp": "(www.)?fapmanga.com/(truyen-hentai/[^/]+|[^/]+/[^/]+)",
     "description": "Đọc truyện hentai chất lượng cao tại FapManga",
@@ -10,5 +10,13 @@
     "language": "javascript",
     "type": "comic",
     "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
   }
 }
