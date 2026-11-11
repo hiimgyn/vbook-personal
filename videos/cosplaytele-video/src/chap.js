@@ -37,7 +37,8 @@ function execute(url) {
 
     doc.select(".entry-content iframe").forEach(function(el) {
         var src = (el.attr("src") || "") + "";
-        pushTrack(tracks, seen, "Embed " + idx, src);
+        // Embed (cossora...) trả 404 nếu thiếu Referer cosplaytele -> gửi kèm URL bài viết để track.js mở trang gốc
+        if (src) pushTrack(tracks, seen, "Embed " + idx, normalizeLink(src) + "#post=" + url);
         idx = idx + 1;
     });
 

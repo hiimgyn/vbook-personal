@@ -22,7 +22,31 @@ function execute(url, page) {
     if (response.ok) {
         let doc = response.html();
         let list = [];
-        doc.select('.manga-card, article.manga-card').forEach(el => {
+
+        // Top tuần/tháng: lấy từ bảng xếp hạng ở trang chủ (?rank=week|month)
+        let rank = /[?&]rank=(\w+)/.exec(url);
+        if (rank) {
+            doc.select('[data-rank-list=' + rank[1] + '] .rank-item a').forEach(a => {
+                list.push({
+                    name: a.attr('title') || a.text().trim(),
+                    link: a.attr('href'),
+                    cover: a.select('img').attr('src').replace(/width=\d+/, 'width=300'),
+                    description: '',
+                    host: BASE_URL
+                });
+            });
+            return Response.success(list);
+        }
+
+        // Trang chủ lặp lại khối "Truyện HOT" ở mọi trang -> chỉ lấy section có nhiều truyện nhất
+        let container = doc;
+        let max = 0;
+        doc.select('section').forEach(s => {
+            let n = s.select('.manga-card').size();
+            if (n > max) { max = n; container = s; }
+        });
+
+        container.select('.manga-card').forEach(el => {
             let a = el.select('a.manga-card-link, a[href*="/truyen-hentai/"]').first();
             if (!a) a = el.select('a').first();
             let img = el.select('img').first();

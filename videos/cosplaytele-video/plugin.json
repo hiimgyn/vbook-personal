@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Cosplaytele Video",
     "author": "hiimgyn",
-    "version": 2,
+    "version": 3,
     "source": "https://cosplaytele.com",
     "regexp": "https?:\\/\\/(?:www\\.)?cosplaytele\\.com\\/[a-zA-Z0-9-]+\\/?$",
     "description": "Cosplay video posts from category video-cosplayy",

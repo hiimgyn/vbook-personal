@@ -17,9 +17,9 @@ function execute(key, page) {
 
     var pageUrl;
     if (p === 1) {
-        pageUrl = BASE_URL + "/category/video-cosplayy/?s=" + encodeURIComponent(key);
+        pageUrl = VIDEO_CAT + "/?s=" + encodeURIComponent(key);
     } else {
-        pageUrl = BASE_URL + "/category/video-cosplayy/page/" + p + "/?s=" + encodeURIComponent(key);
+        pageUrl = VIDEO_CAT + "/page/" + p + "/?s=" + encodeURIComponent(key);
     }
 
     var res = fetch(pageUrl, { method: "GET" });

@@ -9,7 +9,7 @@ function normalizeLink(link) {
     return link;
 }
 
-function resolveEmbed(embedUrl) {
+function resolveEmbed(pageUrl) {
     try {
         if (typeof Engine !== "undefined" && Engine.newBrowser) {
             var browser = Engine.newBrowser();
@@ -19,7 +19,7 @@ function resolveEmbed(embedUrl) {
                         try { browser.setUserAgent(UserAgent.android); } catch (e2) {}
                     }
                 }
-                browser.launch(embedUrl, 6000);
+                browser.launch(pageUrl, 8000);
                 var reqs = browser.urls() || [];
                 for (var i = 0; i < reqs.length; i++) {
                     var u = (reqs[i] || "") + "";
@@ -38,6 +38,12 @@ function resolveEmbed(embedUrl) {
 function execute(url) {
     if (!url) return Response.error("No track");
     url = normalizeLink(url);
+    var postUrl = null;
+    var pm = url.match(/#post=(.+)$/);
+    if (pm) {
+        postUrl = pm[1];
+        url = url.replace(/#post=.+$/, "");
+    }
 
     var host = BASE_URL;
     var m = url.match(/^(https?:\/\/[^\/]+)/);
@@ -57,7 +63,7 @@ function execute(url) {
     }
 
     // Try resolving embed stream with VBook browser engine
-    var streamUrl = resolveEmbed(url);
+    var streamUrl = resolveEmbed(postUrl || url);
     if (streamUrl) {
         var streamHost = host;
         var sm = streamUrl.match(/^(https?:\/\/[^\/]+)/);

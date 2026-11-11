@@ -1,5 +1,6 @@
-let BASE_URL = 'https://nettruyen.gg';
+let BASE_URL = 'https://hinettruyen.com';
 let BACKUP_URLS = [
+    'https://nettruyen.gg',
     'https://nettruyen.africa'
 ];
 

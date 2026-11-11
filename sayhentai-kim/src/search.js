@@ -2,11 +2,7 @@ load('config.js');
 
 function execute(key, page) {
     if (!page) page = '1';
-    let url = BASE_URL + '/?s=' + encodeURIComponent(key);
-    if (page !== '1') {
-        url = BASE_URL + '/page/' + page + '/?s=' + encodeURIComponent(key);
-    }
-
+    let url = BASE_URL + '/search?q=' + encodeURIComponent(key) + '&page=' + page;
     let response = fetch(url, {
         headers: {
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36',

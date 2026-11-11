@@ -18,7 +18,7 @@ function execute(url) {
         if (el) {
             el.forEach(e => {
                 let href = e.attr('href');
-                let name = e.text().trim().replace(/\n.*$/, '').trim();
+                let name = e.select('.chap-name').text().trim() || e.attr('title') || e.text().trim();
                 // Filter out navigation buttons
                 if (!href || seen[href]) return;
                 if (name.includes('Đọc từ đầu') || name.includes('Đọc chap mới')) return;
