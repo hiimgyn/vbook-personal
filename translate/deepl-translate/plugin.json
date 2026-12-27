@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "name": "DeepL Translate",
+    "author": "hiimgyn",
+    "version": 1,
+    "source": "https://www.deepl.com",
+    "description": "Dịch nội dung bằng DeepL API Free hoặc Pro",
+    "locale": "global",
+    "regexp": "",
+    "type": "translate",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "language": "language.js",
+    "model": "model.js",
+    "style": "style.js",
+    "translate": "translate.js"
+  },
+  "config": {
+    "support_auto_detect": true,
+    "max_line": 500,
+    "max_length": 30000,
+    "support_url": "https://www.deepl.com/your-account/keys",
+    "deepl_key": {
+      "title": "API key",
+      "subtitle": "Key gói Free (đuôi :fx) hoặc Pro, tự chọn đúng máy chủ",
+      "mode": "input",
+      "default": ""
+    }
+  }
+}

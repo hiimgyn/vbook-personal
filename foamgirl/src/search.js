@@ -1,11 +1,10 @@
 load('config.js');
 function execute(key, page) {
   if (!page) page = "1";
-    url = BASE_URL + "/page/" + page + "?post_type=post&s=" + key;
+    let url = BASE_URL + "/page/" + page + "?post_type=post&s=" + encodeURIComponent(key);
   let response = fetch(url, {method: "GET"})
   if (response.ok) {
     let doc = response.html();
-    Console.log(doc)
     let data = [];
     doc.select("ul#index_ajax_list > li").forEach(e => {
             data.push({

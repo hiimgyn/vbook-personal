@@ -13,7 +13,7 @@
   },
   "config": {
     "preload_size": 3,
-    "max_length": 600,
+    "max_length": 200,
     "required_api_key": false,
     "support_url": ""
   }

@@ -17,16 +17,18 @@ function sleep(ms) {
     while (Date.now() - start < ms) {}
 }
 
+// MangaDex chặn User-Agent giả trình duyệt (trả trang xác minh), nên khai báo đúng tên app.
 function fetchWithRetry(url, retries) {
     if (!retries) retries = 3;
+    let response = null;
     for (let i = 0; i < retries; i++) {
         try {
-            let response = fetch(url);
+            response = fetch(url, { headers: { "User-Agent": "vBook/1.0" } });
             if (response && response.ok) return response;
         } catch (e) {}
         if (i < retries - 1) sleep(1000 * (i + 1));
     }
-    return null;
+    return response;
 }
 
 function getDisplayLanguageData(value) {

@@ -18,10 +18,10 @@
       "name": "Gemini TTS",
       "author": "hiimgyn",
       "version": 1,
-      "source": "https://gemini.google.com",
+      "source": "https://ai.google.dev",
       "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/tts/gemini-tts/plugin.zip",
       "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/tts/gemini-tts/icon.png",
-      "description": "Nghe truyện bằng Gemini TTS",
+      "description": "Nghe truyện bằng Gemini TTS (Gemini API, dùng API key của bạn)",
       "type": "tts"
     },
     {
@@ -35,16 +35,6 @@
       "type": "tts"
     },
     {
-      "name": "Zalo AI TTS",
-      "author": "hiimgyn",
-      "version": 1,
-      "source": "https://ai.zalo.cloud/docs/api/getting-started",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/tts/zalo-tts/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/tts/zalo-tts/icon.png",
-      "description": "Nghe truyện bằng Zalo AI TTS",
-      "type": "tts"
-    },
-    {
       "name": "Tiktok TTS",
       "author": "hiimgyn",
       "version": 1,
@@ -52,6 +42,16 @@
       "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/tts/tiktok-tts/plugin.zip",
       "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/tts/tiktok-tts/icon.png",
       "description": "Nghe truyện bằng Tiktok TTS",
+      "type": "tts"
+    },
+    {
+      "name": "Zalo AI TTS",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://ai.zalo.cloud/docs/api/getting-started",
+      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/tts/zalo-tts/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/tts/zalo-tts/icon.png",
+      "description": "Nghe truyện bằng Zalo AI TTS",
       "type": "tts"
     }
   ]

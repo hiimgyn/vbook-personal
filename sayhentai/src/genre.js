@@ -4,16 +4,13 @@ function execute() {
     if (response.ok) {
         let doc = response.html();
         const data = [];
-        doc.select('.page-genres li a').forEach(e => {
-            let fullText = e.text();
-            let spanText = e.select('span').text();
-            let title = fullText.replace(spanText, '').trim();
-            
-            data.push({
-                title: title,
-                input: e.attr('href'),
-                script: 'gen.js'
-            });
+        const seen = {};
+        doc.select('a[href*="/genre/"]').forEach(e => {
+            let title = e.text().replace(e.select('span').text(), '').replace(/\s*[\d.,]+\s*truyện\s*$/i, '').trim();
+            let href = e.attr('href');
+            if (!title || seen[href]) return;
+            seen[href] = true;
+            data.push({ title: title, input: href, script: 'gen.js' });
         });
         return Response.success(data);
     }

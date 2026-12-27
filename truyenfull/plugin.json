@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Truyện Full",
     "author": "hiimgyn",
-    "version": 8,
+    "version": 9,
     "source": "https://truyenhoan.com",
     "regexp": "(www.)?(truyenhoan|truyenfull).(com|vn|net|io|bio|vision|today)/[^/]+/?$",
     "description": "Đọc truyện trên trang Truyện Full",

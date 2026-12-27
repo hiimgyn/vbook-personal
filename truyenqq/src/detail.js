@@ -10,7 +10,7 @@ function execute(url) {
             cover = "http:" + cover;
         }
         return Response.success({
-            name: doc.select("h1[itemprop=name]").text(),
+            name: doc.select(".book_info h1, h1[itemprop=name]").first().text(),
             cover: cover,
             host: BASE_URL,
             author: doc.select("a.org").text(),

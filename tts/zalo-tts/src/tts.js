@@ -3,14 +3,15 @@ load("voice_list.js");
 let apiKeys = [];
 let index = 0;
 try {
-    apiKeys = (api_keys || "").split("\n").filter(k => k !== "");
+    apiKeys = (api_keys || "").split("\n").map(function (k) { return k.trim(); }).filter(function (k) { return k !== ""; });
 } catch (e) {}
 
 function execute(text, voice) {
+    if (apiKeys.length === 0) return Response.error("Chưa có API key Zalo AI: thêm key trong cài đặt của extension");
     let voiceInfo = voices.find(function (e) {
         return e.id == voice;
     });
-    const asyncUrl = getAsyncSpeakUrl(text, voiceInfo.id, '1.0', 'mp3');
+    const asyncUrl = getAsyncSpeakUrl(text, voiceInfo ? voiceInfo.id : voice, '1.0', 'mp3');
 
     if (asyncUrl) {
 
@@ -27,7 +28,7 @@ function execute(text, voice) {
             return Response.success(response.base64());
         }
     }
-    return null;
+    return Response.error("Zalo AI TTS không trả về âm thanh (key sai hoặc hết lượt?)");
 }
 
 function getAsyncSpeakUrl(text, voice, speed, format) {
@@ -53,7 +54,7 @@ function getAsyncSpeakUrl(text, voice, speed, format) {
             if (json.error_code === 0 && json.data && json.data.url) {
                 return json.data.url;
             } else {
-                apiKeys = apiKeys.filter(key => key !== apiKey);
+                apiKeys = apiKeys.filter(function (key) { return key !== apiKey; });
             }
         } catch (err) {
             return null;

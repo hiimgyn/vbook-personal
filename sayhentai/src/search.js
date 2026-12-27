@@ -1,6 +1,7 @@
+load('config.js');
 function execute(key, page) {
     if (!page) page = '1';
-    let response = fetch('https://sayhentai.sh/search', {
+    let response = fetch(BASE_URL + '/search', {
         method: "GET",
         queries: {
             s : key,
@@ -17,7 +18,7 @@ function execute(key, page) {
                 link: e.select("h3 a").attr("href"),
                 cover: e.select("img.img-responsive").attr("data-src") || e.select("img.img-responsive").attr("src"),
                 description: e.select('.chapter').first().text(),
-                host: "https://sayhentai.sh"
+                host: BASE_URL
             });
         });
         return Response.success(comiclist, next);

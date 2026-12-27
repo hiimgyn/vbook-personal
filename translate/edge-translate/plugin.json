@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "Edge Translate",
+    "author": "hiimgyn",
+    "version": 1,
+    "source": "https://edge.microsoft.com/translate",
+    "description": "Dịch truyện bằng Edge Translate",
+    "type": "translate",
+    "encrypt": false,
+    "locale": "global"
+  },
+  "script": {
+    "language": "language.js",
+    "translate": "translate.js"
+  },
+  "config": {
+    "support_auto_detect": true,
+    "max_line": 500,
+    "max_length": 20000
+  }
+}

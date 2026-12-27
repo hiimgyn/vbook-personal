@@ -29,14 +29,7 @@ function execute(url, page) {
         let link = titleEl ? titleEl.attr("href") : "";
         if (!name || !link) return;
 
-        let cover = "";
-        let img = e.select("img.cover").first();
-        if (img) {
-            cover = img.attr("src") || "";
-        } else {
-            let lazy = e.select(".lazyimg").first();
-            if (lazy) cover = lazy.attr("data-image") || "";
-        }
+        let cover = e.select("img.cover").attr("src") || e.select("[data-image]").attr("data-image") || "";
 
         let author = e.select(".author").first();
         let authorText = author ? author.text().trim() : "";

@@ -12,7 +12,7 @@ function execute(text, voice) {
     let response = fetch("https://api16-normal-c-useast1a.tiktokv.com/media/api/text/speech/invoke/", {
         method: 'POST',
         queries: {
-            "text_speaker": voiceInfo.id,
+            "text_speaker": voiceInfo ? voiceInfo.id : voice,
             "req_text": text,
             "speaker_map_type": "0",
             "aid": "1233"
@@ -24,6 +24,7 @@ function execute(text, voice) {
         }
     });
 
+    if (!response.ok) return Response.error("TikTok TTS HTTP " + response.status);
     let resultText = response.text();
 
     // Parse JSON if it looks like JSON
@@ -38,5 +39,5 @@ function execute(text, voice) {
         }
     }
 
-    return null;
+    return Response.error("TikTok TTS trả về dữ liệu không hợp lệ");
 }
