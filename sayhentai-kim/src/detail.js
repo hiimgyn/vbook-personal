@@ -19,14 +19,15 @@ function execute(url) {
         let authorEl = doc.select('.author, .director, dd.author');
         let author = (authorEl && authorEl.text().trim()) ? authorEl.text().trim() : 'Đang cập nhật';
 
-        let descEl = doc.select('.entry-content, .film-content, #film-content');
+        doc.select('.the_tag_list').remove();
+        let descEl = doc.select('article.item-content');
         let description = descEl ? descEl.html() : '';
 
         let statusEl = doc.select('.status, .movie-detail');
         let status = statusEl ? statusEl.text() : '';
 
         let genres = [];
-        let genreEls = doc.select('a[href*="/the-loai/"]');
+        let genreEls = doc.select('.movie-detail a[href*="/the-loai/"]');
         if (genreEls) {
             genreEls.forEach(e => {
                 let gName = e.text().replace(/^[\s\-\–]+/, '').trim();
@@ -48,7 +49,7 @@ function execute(url) {
             description: description,
             detail: 'Tác giả: ' + author + (status ? '<br>' + status.slice(0, 50) : ''),
             host: BASE_URL,
-            ongoing: status.indexOf('hoàn thành') === -1,
+            ongoing: status.toLowerCase().indexOf('hoàn thành') === -1,
             genres: genres
         });
     }
