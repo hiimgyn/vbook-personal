@@ -132,10 +132,10 @@
       "tag": "nsfw"
     },
     {
-      "name": "CosplayteleVideo",
+      "name": "Cosplaytele Video",
       "author": "hiimgyn",
       "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/videos/cosplaytele-video/plugin.zip",
-      "version": 3,
+      "version": 4,
       "source": "https://cosplaytele.com",
       "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/videos/cosplaytele-video/icon.png",
       "description": "Cosplay Video",
@@ -201,6 +201,210 @@
       "type": "comic",
       "locale": "vi_VN",
       "tag": "nsfw"
+    },
+    {
+      "name": "Google TTS",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://translate.google.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/google-tts/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/google-tts/icon.png",
+      "description": "Nghe truyện bằng Google TTS",
+      "type": "tts"
+    },
+    {
+      "name": "Gemini TTS",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://ai.google.dev",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/gemini-tts/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/gemini-tts/icon.png",
+      "description": "Nghe truyện bằng Gemini TTS (Gemini API, dùng API key của bạn)",
+      "type": "tts",
+      "locale": "global"
+    },
+    {
+      "name": "Bing TTS",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://www.bing.com/translator",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/bing-tts/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/bing-tts/icon.png",
+      "description": "Nghe truyện bằng Bing TTS",
+      "type": "tts"
+    },
+    {
+      "name": "Tiktok TTS",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://www.tiktok.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/tiktok-tts/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/tiktok-tts/icon.png",
+      "description": "Nghe truyện bằng Tiktok TTS",
+      "type": "tts"
+    },
+    {
+      "name": "Zalo AI TTS",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://ai.zalo.cloud/docs/api/getting-started",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/zalo-tts/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/tts/zalo-tts/icon.png",
+      "description": "Nghe truyện bằng Zalo AI TTS",
+      "type": "tts"
+    },
+    {
+      "name": "Gemini AI",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://ai.google.dev",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/gemini-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/gemini-ai/icon.png",
+      "description": "Trợ lý AI dùng Google Gemini (chat, tóm tắt, giải thích...)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "ChatGPT AI",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://platform.openai.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/chatgpt-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/chatgpt-ai/icon.png",
+      "description": "Trợ lý AI dùng OpenAI ChatGPT (chat, tóm tắt, giải thích...)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "Claude AI",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://platform.claude.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/claude-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/claude-ai/icon.png",
+      "description": "Trợ lý AI dùng Anthropic Claude (chat, tóm tắt, giải thích...)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "DeepSeek AI",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://platform.deepseek.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/deepseek-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/deepseek-ai/icon.png",
+      "description": "Trợ lý AI dùng DeepSeek (chat, tóm tắt, giải thích...)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "Grok AI",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://console.x.ai",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/grok-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/grok-ai/icon.png",
+      "description": "Trợ lý AI dùng xAI Grok (chat, tóm tắt, giải thích...)",
+      "type": "ai",
+      "locale": "global"
+    },
+    {
+      "name": "Google Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://translate.google.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/google-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/google-translate/icon.png",
+      "description": "Dịch truyện bằng Google Translate, không cần API key",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "Edge Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://edge.microsoft.com/translate",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/edge-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/edge-translate/icon.png",
+      "description": "Dịch truyện bằng Edge Translate",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "Baidu Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://fanyi.baidu.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/baidu-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/baidu-translate/icon.png",
+      "description": "Dịch truyện bằng Baidu Translate",
+      "type": "translate"
+    },
+    {
+      "name": "DeepL Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://www.deepl.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/deepl-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/deepl-translate/icon.png",
+      "description": "Dịch nội dung bằng DeepL API Free hoặc Pro",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "Gemini Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://ai.google.dev",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/gemini-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/gemini-translate/icon.png",
+      "description": "Dịch nội dung bằng Google Gemini API",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "ChatGPT Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://platform.openai.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/chatgpt-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/chatgpt-translate/icon.png",
+      "description": "Dịch nội dung bằng OpenAI ChatGPT API",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "Claude Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://platform.claude.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/claude-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/claude-translate/icon.png",
+      "description": "Dịch nội dung bằng Anthropic Claude API",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "DeepSeek Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://platform.deepseek.com",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/deepseek-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/deepseek-translate/icon.png",
+      "description": "Dịch nội dung bằng DeepSeek API",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "Grok Translate",
+      "author": "hiimgyn",
+      "version": 1,
+      "source": "https://console.x.ai",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/grok-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/grok-translate/icon.png",
+      "description": "Dịch nội dung bằng xAI Grok API",
+      "type": "translate",
+      "locale": "global"
     }
   ]
 }
