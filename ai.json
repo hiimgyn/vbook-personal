@@ -9,8 +9,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://ai.google.dev",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/gemini-ai/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/gemini-ai/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/gemini-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/gemini-ai/icon.png",
       "description": "Trợ lý AI dùng Google Gemini (chat, tóm tắt, giải thích...)",
       "type": "ai"
     },
@@ -19,8 +19,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://platform.openai.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/chatgpt-ai/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/chatgpt-ai/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/chatgpt-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/chatgpt-ai/icon.png",
       "description": "Trợ lý AI dùng OpenAI ChatGPT (chat, tóm tắt, giải thích...)",
       "type": "ai"
     },
@@ -29,8 +29,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://platform.claude.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/claude-ai/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/claude-ai/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/claude-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/claude-ai/icon.png",
       "description": "Trợ lý AI dùng Anthropic Claude (chat, tóm tắt, giải thích...)",
       "type": "ai"
     },
@@ -39,8 +39,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://platform.deepseek.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/deepseek-ai/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/deepseek-ai/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/deepseek-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/deepseek-ai/icon.png",
       "description": "Trợ lý AI dùng DeepSeek (chat, tóm tắt, giải thích...)",
       "type": "ai"
     },
@@ -49,8 +49,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://console.x.ai",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/grok-ai/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/ai/grok-ai/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/grok-ai/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/ai/grok-ai/icon.png",
       "description": "Trợ lý AI dùng xAI Grok (chat, tóm tắt, giải thích...)",
       "type": "ai"
     }

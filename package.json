@@ -16,7 +16,8 @@
   "scripts": {
     "auto-pack": "node scripts/auto_bump_and_pack.js",
     "pack": "pwsh -File scripts/pack_plugin.ps1",
-    "check-ver": "node scripts/audit_versions.js"
+    "check-ver": "node scripts/audit_versions.js",
+    "purge": "node scripts/purge_cdn.js"
   },
   "dependencies": {
     "playwright": "^1.63.0"

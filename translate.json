@@ -9,8 +9,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://translate.google.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/google-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/google-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/google-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/google-translate/icon.png",
       "description": "Dịch truyện bằng Google Translate, không cần API key",
       "type": "translate"
     },
@@ -19,8 +19,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://edge.microsoft.com/translate",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/edge-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/edge-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/edge-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/edge-translate/icon.png",
       "description": "Dịch truyện bằng Edge Translate",
       "type": "translate"
     },
@@ -29,8 +29,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://fanyi.baidu.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/baidu-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/baidu-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/baidu-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/baidu-translate/icon.png",
       "description": "Dịch truyện bằng Baidu Translate",
       "type": "translate"
     },
@@ -39,8 +39,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://www.deepl.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/deepl-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/deepl-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/deepl-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/deepl-translate/icon.png",
       "description": "Dịch nội dung bằng DeepL API Free hoặc Pro",
       "type": "translate"
     },
@@ -49,8 +49,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://ai.google.dev",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/gemini-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/gemini-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/gemini-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/gemini-translate/icon.png",
       "description": "Dịch nội dung bằng Google Gemini API",
       "type": "translate"
     },
@@ -59,8 +59,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://platform.openai.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/chatgpt-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/chatgpt-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/chatgpt-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/chatgpt-translate/icon.png",
       "description": "Dịch nội dung bằng OpenAI ChatGPT API",
       "type": "translate"
     },
@@ -69,8 +69,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://platform.claude.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/claude-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/claude-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/claude-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/claude-translate/icon.png",
       "description": "Dịch nội dung bằng Anthropic Claude API",
       "type": "translate"
     },
@@ -79,8 +79,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://platform.deepseek.com",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/deepseek-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/deepseek-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/deepseek-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/deepseek-translate/icon.png",
       "description": "Dịch nội dung bằng DeepSeek API",
       "type": "translate"
     },
@@ -89,8 +89,8 @@
       "author": "hiimgyn",
       "version": 1,
       "source": "https://console.x.ai",
-      "path": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/grok-translate/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/hiimgyn/vbook-personal/main/translate/grok-translate/icon.png",
+      "path": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/grok-translate/plugin.zip",
+      "icon": "https://cdn.jsdelivr.net/gh/hiimgyn/vbook-personal@main/translate/grok-translate/icon.png",
       "description": "Dịch nội dung bằng xAI Grok API",
       "type": "translate"
     }
