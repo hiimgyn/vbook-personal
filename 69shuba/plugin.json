@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "69书吧",
+    "author": "hiimgyn",
+    "version": 1,
+    "source": "https://www.69shuba.com",
+    "regexp": "(https?:\\/\\/)?(www\\.)?69shuba\\.com\\/book\\/\\d+(\\.htm|\\/)?",
+    "description": "Đọc truyện trên trang 69shuba.com",
+    "locale": "zh_CN",
+    "type": "novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
